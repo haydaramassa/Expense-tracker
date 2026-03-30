@@ -261,3 +261,60 @@ mvn javafx:run
 ## License
 
 This project is for learning and portfolio purposes.
+
+
+## Screenshots
+
+### Login
+![Login](login.png)
+
+### Registration
+![Registration](registeration.png)
+
+### Reset Password
+![Reset Password](resetpassword.png)
+
+### Dashboard 1
+![Dashboard 1](dashboard.png)
+
+### Dashboard 2
+![Dashboard 2](dashboard2.png)
+
+### Dashboard 3
+![Dashboard 3](dashboard3.png)
+
+### Dashboard 4
+![Dashboard 4](dashboard4.png)
+
+### Dashboard 5
+![Dashboard 5](dashboard5.png)
+
+### Add Transaction
+![Add Transaction](addtransaction.png)
+
+### Edit Transaction
+![Edit Transaction](edittransaction.png)
+
+### Delete Transaction
+![Delete Transaction](deletetranscation.png)
+
+### Create New Category
+![Create New Category](createnewcategory.png)
+
+### View Category
+![View Category](viewcategory.png)
+
+### Edit Category
+![Edit Category](editcategory.png)
+
+### Delete Category
+![Delete Category](deletecategory.png)
+
+### View Chart 1
+![View Chart 1](viewchart1.png)
+
+### View Chart 2
+![View Chart 2](viewchart2.png)
+
+### Monthly Transaction
+![Monthly Transaction](monthlytransaction.png)
