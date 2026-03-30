@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="450.0" prefWidth="420.0"
+            styleClass="field-background"
+            stylesheets="@../style/style.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.expense_tracker.ui.MonthlyTransactionsController">
+
+    <children>
+        <VBox spacing="10.0"
+              AnchorPane.topAnchor="15.0"
+              AnchorPane.bottomAnchor="15.0"
+              AnchorPane.leftAnchor="15.0"
+              AnchorPane.rightAnchor="15.0">
+
+            <children>
+                <Label fx:id="lblTitle"
+                       text="Monthly Transactions"
+                       styleClass="text-size-md"
+                       textFill="WHITE" />
+
+                <Label fx:id="lblEmptyMessage"
+                       text="No transactions for this month"
+                       styleClass="text-light-gray"
+                       textFill="WHITE"
+                       visible="false"
+                       managed="false" />
+
+                <ScrollPane fitToWidth="true"
+                            prefHeight="390.0"
+                            styleClass="transaction-scroll">
+                    <content>
+                        <VBox fx:id="transactionsContainer" spacing="10.0">
+                            <padding>
+                                <Insets top="5.0" right="5.0" bottom="5.0" left="5.0"/>
+                            </padding>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

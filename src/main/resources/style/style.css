@@ -1,0 +1,523 @@
+/* for debugging */
+/*
+Label, TextField, Button, PasswordField, ComboBox, DatePicker {
+    -fx-border-width: 1px;
+    -fx-border-color: #fff;
+}
+
+VBox {
+    -fx-border-width: 1px;
+    -fx-border-color: red;
+}
+
+HBox {
+    -fx-border-width: 1px;
+    -fx-border-color: blue;
+}
+
+GridPane {
+    -fx-border-width: 1px;
+    -fx-border-color: green;
+}
+*/
+
+/* generic classes */
+Button {
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell:hover,
+Button:hover {
+    -fx-opacity: 0.5;
+}
+
+/* scrollpane */
+ScrollPane,
+ScrollPane > .viewport {
+   -fx-background-color: transparent;
+}
+
+/* =========================
+   BASE TEXT
+   ========================= */
+.text-size-lg {
+    -fx-font-size: 36px;
+}
+
+.text-size-md {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+}
+
+.text-size-sm {
+    -fx-font-size: 12px;
+}
+
+.text-white {
+    -fx-text-fill: #fff;
+}
+
+.text-light-red {
+    -fx-text-fill: #ba2f2f;
+}
+
+.text-light-green {
+    -fx-text-fill: #33ba2f;
+}
+
+.text-light-gray {
+    -fx-text-fill: #BEB9B9;
+    -fx-font-size: 16px;
+}
+
+.text-weight-700 {
+    -fx-font-weight: 700;
+}
+
+.text-underline {
+    -fx-underline: true;
+}
+
+/* =========================
+   BACKGROUNDS
+   ========================= */
+.bg-light-blue {
+    -fx-background-color: #377BE1;
+}
+
+.bg-light-white {
+    -fx-background-color: #377BE1;
+}
+
+.bg-light-red {
+    -fx-background-color: #e13742;
+}
+
+.main-background {
+    -fx-background-color: #383838;
+}
+
+.field-background {
+    -fx-background-color: #515050;
+}
+
+/* =========================
+   LAYOUT / PADDING
+   ========================= */
+.padding-10px {
+    -fx-padding: 10px;
+}
+
+.dashboard-padding {
+    -fx-padding: 33px 43px;
+}
+
+/* =========================
+   BORDERS
+   ========================= */
+.rounded-border {
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.border-light-gray {
+    -fx-border-width: 5px;
+    -fx-border-color: #515050;
+}
+
+.border-light-red {
+    -fx-border-width: 5px;
+    -fx-border-color: #FF1744;
+}
+
+/* =========================
+   LINKS / HEADER
+   ========================= */
+.link-text {
+    -fx-cursor: hand;
+}
+
+.link-text:hover {
+    -fx-text-fill: #4265c7;
+}
+
+.header {
+    -fx-font-size: 96px;
+    -fx-font-weight: 300;
+}
+
+/* =========================
+   COMBO / DATE PICKER
+   ========================= */
+.combo-box .list-cell,
+.date-picker .text-field {
+    -fx-background-color: #515050;
+    -fx-text-fill: #BEB9B9;
+}
+
+/* =========================
+   TABLE
+   ========================= */
+.table-view .column-header {
+    -fx-background-color: #515050;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #fff;
+}
+
+.table-view .scroll-bar:horizontal,
+.table-view .scroll-bar:vertical {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+}
+
+.custom-table {
+    -fx-background-color: #3f3f3f;
+    -fx-control-inner-background: #3f3f3f;
+    -fx-border-color: #8a8a8a;
+    -fx-border-width: 1;
+    -fx-table-cell-border-color: #6a6a6a;
+    -fx-selection-bar: #515050;
+    -fx-selection-bar-non-focused: #515050;
+}
+
+.custom-table .virtual-flow,
+.custom-table .clipped-container,
+.custom-table .sheet,
+.custom-table .viewport {
+    -fx-background-color: #3f3f3f;
+}
+
+.custom-table .column-header-background,
+.custom-table .column-header,
+.custom-table .filler,
+.custom-table .corner {
+    -fx-background-color: #515050;
+}
+
+.custom-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+.custom-table .table-row-cell {
+    -fx-background-color: #3f3f3f;
+    -fx-cell-size: 40px;
+    -fx-border-color: #5a5a5a;
+    -fx-border-width: 0 0 1 0;
+}
+
+.custom-table .table-cell {
+    -fx-text-fill: #d9d9d9;
+    -fx-font-size: 14px;
+    -fx-border-color: transparent #5a5a5a transparent transparent;
+    -fx-padding: 0 0 0 10;
+    -fx-alignment: CENTER-LEFT;
+}
+
+.custom-table .placeholder {
+    -fx-background-color: #3f3f3f;
+}
+
+.custom-table .placeholder .label {
+    -fx-text-fill: #d0d0d0;
+}
+
+.custom-table .scroll-bar:horizontal,
+.custom-table .scroll-bar:vertical {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+}
+
+/* =========================
+   TRANSACTION / RIGHT PANEL
+   ========================= */
+.transaction-panel {
+    -fx-background-color: #5a5a5a;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.transaction-title {
+    -fx-font-size: 18px;
+    -fx-text-fill: #e5e5e5;
+}
+
+.transaction-plus {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e5e5e5;
+}
+
+.transaction-card {
+    -fx-background-color: #555555;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 8;
+}
+
+.transaction-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.transaction-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.transaction-list {
+    -fx-background-color: transparent;
+}
+
+.transaction-item {
+    -fx-background-color: #3f3f3f;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.transaction-category {
+    -fx-text-fill: #c7c74a;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.transaction-name {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.transaction-date {
+    -fx-text-fill: #cfcfcf;
+    -fx-font-size: 10px;
+}
+
+.transaction-amount-income {
+    -fx-text-fill: #36c94b;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.transaction-amount-expense {
+    -fx-text-fill: #c73b48;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* =========================
+   CATEGORY ITEMS
+   ========================= */
+.category-item-card {
+    -fx-background-color: #626262;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+.category-item-name {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+}
+
+.category-color-box {
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #666666;
+    -fx-border-width: 1;
+}
+
+/* =========================
+   BUTTONS
+   ========================= */
+.transparent-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+}
+
+.transparent-btn:hover {
+    -fx-background-color: transparent;
+}
+
+.transparent-btn:pressed {
+    -fx-background-color: transparent;
+}
+
+.transparent-btn:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.delete-btn {
+    -fx-background-color: #e63b4a;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+/* =========================
+   BAR CHART
+   ========================= */
+.axis-label {
+    -fx-text-fill: #BEB9B9;
+}
+
+.default-color0.chart-legend-item-symbol {
+    -fx-background-color: #33ba2f;
+}
+
+.default-color1.chart-legend-item-symbol {
+    -fx-background-color: #ba2f2f;
+}/* =========================
+    MONTHLY CHART
+    ========================= */
+ .chart-title {
+     -fx-text-fill: white;
+     -fx-font-size: 20px;
+     -fx-font-weight: bold;
+ }
+
+ .monthly-chart {
+     -fx-background-color: transparent;
+     -fx-padding: 10;
+ }
+
+ .monthly-chart .chart-content {
+     -fx-padding: 10;
+ }
+
+ .monthly-chart .chart-plot-background {
+     -fx-background-color: #f5f5f5;
+     -fx-background-radius: 8;
+ }
+
+ .monthly-chart .chart-vertical-grid-lines,
+ .monthly-chart .chart-horizontal-grid-lines {
+     -fx-stroke: #d7d7d7;
+     -fx-stroke-dash-array: 2 2;
+ }
+
+.monthly-chart .axis {
+    -fx-tick-label-fill: white;
+}
+
+.monthly-chart .axis-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+ .monthly-chart .axis-tick-mark,
+ .monthly-chart .axis-minor-tick-mark {
+     -fx-stroke: #666666;
+ }
+
+ .monthly-chart .chart-legend {
+     -fx-background-color: transparent;
+     -fx-padding: 10 0 0 0;
+ }
+
+ .monthly-chart .chart-legend-item {
+     -fx-text-fill: white;
+     -fx-font-size: 13px;
+     -fx-font-weight: bold;
+ }
+
+ .monthly-chart .chart-legend-item-symbol {
+     -fx-background-radius: 3;
+     -fx-padding: 6;
+ }
+
+ /* Income bars */
+ .monthly-chart .default-color0.chart-bar {
+     -fx-bar-fill: #36c94b;
+ }
+
+ /* Expense bars */
+ .monthly-chart .default-color1.chart-bar {
+     -fx-bar-fill: #e63b4a;
+ }
+
+ /* Legend symbols */
+ .monthly-chart .default-color0.chart-legend-item-symbol {
+     -fx-background-color: #36c94b;
+ }
+
+ .monthly-chart .default-color1.chart-legend-item-symbol {
+     -fx-background-color: #e63b4a;
+ }
+/* ===== Monthly Chart - safer cleanup ===== */
+.chart-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.monthly-chart {
+    -fx-background-color: transparent;
+    -fx-padding: 8;
+}
+
+.monthly-chart .chart-content {
+    -fx-padding: 8;
+}
+
+.monthly-chart .chart-plot-background {
+    -fx-background-color: #4a4a4a;
+    -fx-background-radius: 8;
+}
+
+.monthly-chart .chart-vertical-grid-lines,
+.monthly-chart .chart-horizontal-grid-lines {
+    -fx-stroke: rgba(255,255,255,0.12);
+}
+
+.monthly-chart .axis {
+    -fx-tick-label-fill: white;
+}
+
+.monthly-chart .axis-label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.monthly-chart .axis-tick-mark,
+.monthly-chart .axis-minor-tick-mark {
+    -fx-stroke: white;
+}
+
+.monthly-chart .chart-legend {
+    -fx-background-color: transparent;
+    -fx-padding: 6 0 0 0;
+}
+
+.monthly-chart .chart-legend-item {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.monthly-chart .chart-legend-item-symbol {
+    -fx-background-radius: 4;
+    -fx-padding: 5;
+}
+
+.monthly-chart .default-color0.chart-bar {
+    -fx-bar-fill: #36c94b;
+}
+
+.monthly-chart .default-color1.chart-bar {
+    -fx-bar-fill: #e63b4a;
+}
+
+.monthly-chart .default-color0.chart-legend-item-symbol {
+    -fx-background-color: #36c94b;
+}
+
+.monthly-chart .default-color1.chart-legend-item-symbol {
+    -fx-background-color: #e63b4a;
+}

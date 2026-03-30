@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0"
+            styleClass="field-background"
+            stylesheets="@../style/style.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.expense_tracker.ui.MonthlyChartController">
+
+    <children>
+        <VBox spacing="14.0"
+              AnchorPane.topAnchor="15.0"
+              AnchorPane.bottomAnchor="15.0"
+              AnchorPane.leftAnchor="15.0"
+              AnchorPane.rightAnchor="15.0">
+
+            <children>
+                <Label fx:id="lblChartTitle"
+                       text="Monthly Chart"
+                       styleClass="chart-title"
+                       textFill="WHITE" />
+
+                <BarChart fx:id="monthlyBarChart"
+                          styleClass="monthly-chart"
+                          categoryGap="14.0"
+                          barGap="6.0"
+                          prefHeight="430.0"
+                          prefWidth="670.0"
+                          animated="false"
+                          legendVisible="true">
+                    <xAxis>
+                        <CategoryAxis fx:id="xAxis" label="Month" tickLabelRotation="-45" />                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis" label="Amount" />
+                    </yAxis>
+                </BarChart>
+            </children>
+
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0" />
+            </padding>
+        </VBox>
+    </children>
+</AnchorPane>
